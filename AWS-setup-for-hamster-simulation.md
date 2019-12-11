@@ -103,6 +103,5 @@ and paste in **JSON** tab<br>
   ]
 }
 ```
-# 4. Next step
-Your AWS account has all you need to simulate hamsters in the world.<br>
+<br>
 
